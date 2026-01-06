@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lonestar Phone Repair | Houston Phone Repair</title>
+  <meta name="description" content="Lonestar Phone Repair serving Houston, Sugar Land, Katy, Richmond, Pearland, and League City. Same-day iPhone and Samsung repairs. Call or text for a quote." />
+
+  <style>
+    :root{
+      --bg:#070a12;
+      --card:#0f1626;
+      --card2:#0b1220;
+      --text:#eaf0ff;
+      --muted:#b7c1d6;
+      --line:rgba(255,255,255,.10);
+      --shadow:0 18px 50px rgba(0,0,0,.45);
+      --radius:18px;
+      --accent:#22c55e;
+      --accent2:#2563eb;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+      color:var(--text);
+      background:
+        radial-gradient(900px 500px at 15% 0%, rgba(37,99,235,.25), transparent 60%),
+        radial-gradient(900px 500px at 85% 0%, rgba(34,197,94,.18), transparent 55%),
+        var(--bg);
+    }
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:1100px;margin:0 auto;padding:18px}
+    .topbar{
+      position:sticky; top:0; z-index:10;
+      backdrop-filter: blur(10px);
+      background: rgba(7,10,18,.65);
+      border-bottom:1px solid var(--line);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      padding:12px 6px;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 220px;
+    }
+    .logo{
+      width:42px;height:42px;border-radius:14px;
+      background: linear-gradient(135deg, rgba(34,197,94,.9), rgba(37,99,235,.9));
+      box-shadow: var(--shadow);
+    }
+    .brand b{display:block;font-size:15px}
+    .brand small{display:block;color:var(--muted);margin-top:2px}
+    .navlinks{
+      display:flex; gap:10px; flex-wrap:wrap; justify-content:center;
+      color:var(--muted); font-weight:600; font-size:13px;
+    }
+    .navlinks a{
+      padding:8px 10px; border-radius:999px; border:1px solid transparent;
+    }
+    .navlinks a:hover{color:var(--text); border-color: var(--line); background: rgba(255,255,255,.03)}
+    .actions{display:flex; gap:10px; align-items:center}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      padding:10px 14px; border-radius:14px; border:1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      font-weight:800; font-size:13px;
+    }
+    .btn.primary{
+      border-color: rgba(34,197,94,.35);
+      background: linear-gradient(135deg, rgba(34,197,94,.20), rgba(37,99,235,.16));
+    }
+
+    .hero{
+      padding:26px 0 10px;
+      display:grid; grid-template-columns: 1.15fr .85fr; gap:14px;
+    }
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+      border:1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .heroMain{padding:22px}
+    .kicker{color:var(--muted);font-weight:700;font-size:13px;margin-bottom:10px}
+    h1{margin:0 0 10px;font-size:38px;line-height:1.07;letter-spacing:-.8px}
+    .sub{color:var(--muted);font-size:15px;line-height:1.55;margin:0 0 16px}
+    .heroBtns{display:flex; gap:10px; flex-wrap:wrap}
+    .heroBtns .btn{padding:12px 14px}
+    .pills{display:flex; gap:10px; flex-wrap:wrap; margin-top:14px}
+    .pill{padding:8px 10px;border-radius:999px;border:1px solid var(--line);background:rgba(0,0,0,.18);color:var(--muted);font-size:12px;font-weight:700}
+
+    .heroSide{padding:14px; display:flex; flex-direction:column; gap:10px}
+    .stat{padding:14px;border-radius:16px;border:1px solid var(--line);background:rgba(0,0,0,.18)}
+    .stat b{display:block;margin-bottom:6px}
+    .stat span{color:var(--muted);font-size:13px;line-height:1.4}
+
+    .section{padding:18px 0}
+    .section h2{margin:0 0 12px;font-size:22px;letter-spacing:-.2px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+    .svc{padding:16px}
+    .svc b{display:block;margin:8px 0 6px}
+    .svc p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+    .ico{
+      width:40px;height:40px;border-radius:14px;
+      display:grid;place-items:center;font-weight:900;
+      border:1px solid rgba(37,99,235,.35);
+      background: rgba(37,99,235,.12);
+      color: #93c5fd;
+    }
+
+    /* Tabs */
+    .tabs{padding:14px}
+    .tabBtns{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px}
+    .tabBtn{
+      padding:10px 12px; border-radius:999px; border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      color: var(--muted);
+      font-weight:800; font-size:13px;
+      cursor:pointer;
+    }
+    .tabBtn.active{
+      color: var(--text);
+      border-color: rgba(34,197,94,.35);
+      background: linear-gradient(135deg, rgba(34,197,94,.18), rgba(37,99,235,.12));
+    }
+    .tabPanel{display:none}
+    .tabPanel.active{display:block}
+    .tabPanel .grid{grid-template-columns:repeat(2,1fr)}
+
+    /* Gallery */
+    .gallery{padding:14px}
+    .galGrid{
+      display:grid; grid-template-columns:repeat(3,1fr); gap:10px;
+    }
+    .ph{
+      border-radius:16px; overflow:hidden; border:1px solid var(--line);
+      background: rgba(255,255,255,.03);
+      min-height: 120px;
+      display:grid; place-items:center;
+      color: var(--muted); font-size:12px; font-weight:800;
+    }
+    .ph img{width:100%; height:100%; object-fit:cover; display:block}
+
+    /* Reviews */
+    .reviews{padding:14px}
+    .quote{
+      padding:14px; border-radius:16px; border:1px solid var(--line);
+      background: rgba(0,0,0,.18);
+      color: var(--muted);
+      font-size:13px; line-height:1.5;
+    }
+
+    /* Contact */
+    .contact{padding:16px}
+    .contactRow{display:flex; gap:10px; flex-wrap:wrap; margin-top:10px}
+    .note{color:var(--muted);font-size:12px;margin-top:10px;line-height:1.4}
+
+    footer{padding:28px 0 36px; color:var(--muted); font-size:12px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px}
+
+    @media (max-width: 920px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .tabPanel .grid{grid-template-columns:1fr}
+      .galGrid{grid-template-columns:1fr 1fr}
+      h1{font-size:32px}
+      .brand{min-width:auto}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap">
+      <div class="nav">
+        <div class="brand">
+          <div class="logo" aria-hidden="true"></div>
+          <div>
+            <b>Lonestar Phone Repair</b>
+            <small>@lonestarphonerepair</small>
+          </div>
+        </div>
+
+        <div class="navlinks">
+          <a href="#services">Services</a>
+          <a href="#devices">Devices</a>
+          <a href="#gallery">Gallery</a>
+          <a href="#reviews">Reviews</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="actions">
+          <a class="btn" href="tel:+12813239507">Call</a>
+          <a class="btn primary" href="sms:+12813239507?&body=Hi%20Lonestar%20Phone%20Repair%2C%20I%20need%20a%20quote%20for%20my%20____.%20Issue%3A%20____">Text for Quote</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section class="hero">
+      <div class="card heroMain">
+        <div class="kicker">Houston • Sugar Land • Katy • Richmond • Pearland • League City</div>
+        <h1>Phone repair that actually looks brand new.</h1>
+        <p class="sub">
+          Screens, batteries, charging ports, back glass, cameras, speakers, and water damage diagnostics.
+          Reach out for a quick quote — fast response.
+        </p>
+
+        <div class="heroBtns">
+          <a class="btn primary" href="sms:+12813239507?&body=Hi%20Lonestar%20Phone%20Repair%2C%20I%20need%20a%20quote%20for%20my%20____.%20Issue%3A%20____">Text for a Quote</a>
+          <a class="btn" href="https://maps.app.goo.gl/29Qnk3p5oGjwjRey6?g_st=ic" target="_blank" rel="noreferrer">Google Business</a>
+          <a class="btn" href="https://www.instagram.com/lonestarphonerepair" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
+
+        <div class="pills">
+          <span class="pill">Same-day (most models)</span>
+          <span class="pill">Quality parts</span>
+          <span class="pill">Full testing</span>
+          <span class="pill">Honest quotes</span>
+        </div>
+      </div>
+
+      <div class="card heroSide">
+        <div class="stat">
+          <b>Quick quotes</b>
+          <span>Text your model + issue. We’ll reply fast with options.</span>
+        </div>
+        <div class="stat">
+          <b>Clean work</b>
+          <span>We test everything before/after and keep it transparent.</span>
+        </div>
+        <div class="stat">
+          <b>Contact</b>
+          <span>(281) 323-9507 • lonestarphonerepairs@gmail.com</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="card svc"><div class="ico">⌁</div><b>Screen Repair</b><p>Cracked or unresponsive screen? Restored fast.</p></div>
+        <div class="card svc"><div class="ico">⎍</div><b>Battery Replacement</b><p>Fix fast drain, overheating, random shutdowns.</p></div>
+        <div class="card svc"><div class="ico">⎓</div><b>Charging Port</b><p>Loose cable, no charge, intermittent charging.</p></div>
+        <div class="card svc"><div class="ico">◈</div><b>Back Glass</b><p>Shattered back replaced clean and smooth.</p></div>
+        <div class="card svc"><div class="ico">◎</div><b>Camera / Speaker / Mic</b><p>Blurry photos or audio issues diagnosed.</p></div>
+        <div class="card svc"><div class="ico">≈</div><b>Water Damage</b><p>Diagnostics + honest repair path.</p></div>
+      </div>
+    </section>
+
+    <section id="devices" class="section">
+      <h2>Devices we work on</h2>
+      <div class="card tabs">
+        <div class="tabBtns">
+          <button class="tabBtn active" data-tab="tab-iphone">iPhone</button>
+          <button class="tabBtn" data-tab="tab-samsung">Samsung</button>
+          <button class="tabBtn" data-tab="tab-tablets">iPad / Tablets</button>
+          <button class="tabBtn" data-tab="tab-other">Other</button>
+        </div>
+
+        <div id="tab-iphone" class="tabPanel active">
+          <div class="grid">
+            <div class="card svc"><b>iPhone Screen / OLED</b><p>Cracks, dead touch, lines, black screen.</p></div>
+            <div class="card svc"><b>Back Glass</b><p>Broken back replaced clean.</p></div>
+            <div class="card svc"><b>Battery</b><p>Health low? Random shutdowns? Replaced.</p></div>
+            <div class="card svc"><b>Charging Port</b><p>No charge / loose connection fixed.</p></div>
+          </div>
+        </div>
+
+        <div id="tab-samsung" class="tabPanel">
+          <div class="grid">
+            <div class="card svc"><b>Samsung Screen</b><p>AMOLED replacements and repairs (model dependent).</p></div>
+            <div class="card svc"><b>Battery</b><p>Swollen, fast drain, overheating fixes.</p></div>
+            <div class="card svc"><b>Charging Port</b><p>USB-C issues diagnosed and repaired.</p></div>
+            <div class="card svc"><b>Speaker / Mic</b><p>Audio issues and call problems resolved.</p></div>
+          </div>
+        </div>
+
+        <div id="tab-tablets" class="tabPanel">
+          <div class="grid">
+            <div class="card svc"><b>iPad Screens</b><p>Cracked glass and display issues.</p></div>
+            <div class="card svc"><b>Tablet Charging</b><p>Port issues and charging problems.</p></div>
+            <div class="card svc"><b>Battery</b><p>Weak battery replaced (model dependent).</p></div>
+            <div class="card svc"><b>Diagnostics</b><p>We’ll tell you exactly what’s worth fixing.</p></div>
+          </div>
+        </div>
+
+        <div id="tab-other" class="tabPanel">
+          <div class="grid">
+            <div class="card svc"><b>Other Phones</b><p>LG, Motorola, OnePlus, etc. Ask for availability.</p></div>
+            <div class="card svc"><b>Data / Basic Help</b><p>Some device help is case-by-case.</p></div>
+            <div class="card svc"><b>Accessory Help</b><p>Cases, screen protectors, recommendations.</p></div>
+            <div class="card svc"><b>Quote First</b><p>Text model + issue for a quick answer.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <h2>Before & After Gallery</h2>
+      <div class="card gallery">
+        <div class="note">Replace these placeholders with your repair photos (screenshots, before/after pics). If you send me 3–6 photos, I’ll drop them in for you.</div>
+        <div style="height:10px"></div>
+        <div class="galGrid">
+          <div class="ph">Add Photo 1</div>
+          <div class="ph">Add Photo 2</div>
+          <div class="ph">Add Photo 3</div>
+          <div class="ph">Add Photo 4</div>
+          <div class="ph">Add Photo 5</div>
+          <div class="ph">Add Photo 6</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section">
+      <h2>Reviews</h2>
+      <div class="card reviews">
+        <div class="quote">
+          Want to see what customers are saying? Tap below.
+          <div style="height:12px"></div>
+          <a class="btn primary" href="https://maps.app.goo.gl/29Qnk3p5oGjwjRey6?g_st=ic" target="_blank" rel="noreferrer">View Google Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="card contact">
+        <div><b>Call/Text:</b> <a href="tel:+12813239507">(281) 323-9507</a></div>
+        <div style="margin-top:6px"><b>Email:</b> <a href="mailto:lonestarphonerepairs@gmail.com">lonestarphonerepairs@gmail.com</a></div>
+
+        <div class="contactRow">
+          <a class="btn primary" href="sms:+12813239507?&body=Hi%20Lonestar%20Phone%20Repair%2C%20I%20need%20a%20quote%20for%20my%20____.%20Issue%3A%20____">Text for Quote</a>
+          <a class="btn" href="https://www.instagram.com/lonestarphonerepair" target="_blank" rel="noreferrer">Instagram</a>
+          <a class="btn" href="https://maps.app.goo.gl/29Qnk3p5oGjwjRey6?g_st=ic" target="_blank" rel="noreferrer">Google Business</a>
+        </div>
+
+        <div class="note">
+          Tip: When you text, include your phone model + issue (example: “iPhone 14 Pro cracked screen”).
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="yr"></span> Lonestar Phone Repair • Houston, TX</div>
+      <div>
+        <a href="https://www.instagram.com/lonestarphonerepair" target="_blank" rel="noreferrer">Instagram</a> •
+        <a href="https://maps.app.goo.gl/29Qnk3p5oGjwjRey6?g_st=ic" target="_blank" rel="noreferrer">Google</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // year
+    document.getElementById("yr").textContent = new Date().getFullYear();
+
+    // tabs
+    const btns = document.querySelectorAll(".tabBtn");
+    const panels = document.querySelectorAll(".tabPanel");
+    btns.forEach(b => {
+      b.addEventListener("click", () => {
+        btns.forEach(x => x.classList.remove("active"));
+        panels.forEach(p => p.classList.remove("active"));
+        b.classList.add("active");
+        document.getElementById(b.dataset.tab).classList.add("active");
+      });
+    });
+  </script>
+</body>
+</html>
